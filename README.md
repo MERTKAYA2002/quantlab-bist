@@ -1,6 +1,6 @@
 # QuantLab-BIST
 
-[![CI](https://github.com/<your-username>/quantlab-bist/actions/workflows/ci.yml/badge.svg)](https://github.com/<your-username>/quantlab-bist/actions)
+[![CI](https://github.com/MERTKAYA2002/quantlab-bist/actions/workflows/ci.yml/badge.svg)](https://github.com/MERTKAYA2002/quantlab-bist/actions)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
@@ -28,7 +28,7 @@ infrastructure**, the part that decides whether a backtest result can be trusted
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-username>/quantlab-bist.git
+git clone https://github.com/MERTKAYA2002/quantlab-bist.git
 cd quantlab-bist
 pip install -e ".[dev,data]"
 
